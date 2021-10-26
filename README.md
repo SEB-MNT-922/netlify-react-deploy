@@ -41,4 +41,5 @@ REACT_APP_API_KEY=YOUR_API_KEY_HERE
 ## Resources
 
 [Netlify environment variables](https://docs.netlify.com/configure-builds/environment-variables/#declare-variables)
+
 [React add environment variables](https://create-react-app.dev/docs/adding-custom-environment-variables/)
