@@ -2,6 +2,7 @@
 
 1. Create an account on [Netlify](https://www.netlify.com/)
 1. Create a file called **_redirects** in your **public** folder.  add `/*    /index.html   200` to that file. Push your code to GitHub. Note: the _redirects file does not have an extension.
+1. Make sure you don't have any warnings or errors in your React code. Netlify will see those and cancel your build. (ie unused imports will make your build fail)
 1. Click on the green `New Site from Git` button.
 1. Choose `GitHub`.
 1. Choose your repository.
