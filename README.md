@@ -25,10 +25,11 @@ When you next add and commit your project, it may look like there are massive ch
 **You must prefix the key with `REACT_APP_` for React to load it automatically**
 
 ```
-REACT_APP_API_KEY=keyi9RwVi66DoO4Gf
+REACT_APP_API_KEY=YOUR_API_KEY_HERE
 ```
 
-4. Update anywhere that uses your API Key to use `process.env.REACT_APP_API_KEY` instead.
+4. Restart your local react app (ie cancel and restart `npm start` tab) to read in new environment variables.
+1. Update anywhere that uses your API Key to use `process.env.REACT_APP_API_KEY` instead.
 1. Test that your local app can use the API successfully. 
 1. In your Netlify dashboard navigate to the environment variable portion:  `Site settings > Build & deploy > Environment > Environment variables`
 1. Add the same key & value pair from your `.env` file.
