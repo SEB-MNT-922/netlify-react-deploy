@@ -15,12 +15,12 @@ Set Environment variables
 
 **Note:** `src` *must* be at the root of your repository. If it is not, please follow these instructions:
 
-Base Directory (if client is nested in repo, otherwise just a “/“)
-- client/
-Build Command
-- npm run build
-Publish Directory
-- client/build
+- Base Directory (if client is nested in repo, otherwise just a “/“)
+  - client/
+- Build Command
+  - npm run build
+- Publish Directory
+  - client/build
 
 ## Adding Environment Variables
 
