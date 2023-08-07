@@ -10,10 +10,17 @@
 
 Your site will re-deploy whenever you push to master
 
+Set Environment variables
+- CI - false
+
 **Note:** `src` *must* be at the root of your repository. If it is not, please follow these instructions:
 
-Navigatie to your project, then navigate to the React sub-repo. Remove the _REACT README.md_  (NOT YOUR PROJECT README), then move ALL React contents (including the hidden files) up one level, to the Git repo.
-When you next add and commit your project, it may look like there are massive changes to your repo. Make sure, if it says “deleted ./ReactApp/fileName.jsx”, that there is also a “created ./fileName.jsx”, which means it was just moved, not deleted and created.
+Base Directory (if client is nested in repo, otherwise just a “/“)
+- client/
+Build Command
+- npm run build
+Publish Directory
+- client/build
 
 ## Adding Environment Variables
 
